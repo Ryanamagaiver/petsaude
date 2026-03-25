@@ -1,0 +1,196 @@
+@import url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cabinet Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cabinet Grotesk", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-stone-50 text-stone-900 antialiased font-sans font-bold;
+  }
+}
+
+@layer utilities {
+  .animate-in {
+    animation-duration: 0.5s;
+    animation-fill-mode: both;
+  }
+
+  /* WHO SECTION CSS */
+  .who-section {
+    background-color: #072e1e;
+    border-radius: 20px;
+    padding: 28px 20px;
+    margin-bottom: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    text-align: left;
+  }
+
+  @media (min-width: 560px) {
+    .who-section {
+      padding: 48px 40px;
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 40px;
+    }
+  }
+
+  .who-left {
+    flex: 1;
+  }
+
+  .who-right {
+    width: 100%;
+  }
+
+  @media (min-width: 560px) {
+    .who-right {
+      width: 260px;
+      flex-shrink: 0;
+    }
+  }
+
+  .who-eyebrow {
+    font-size: 11px;
+    font-weight: 500;
+    color: #5DCAA5;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 10px;
+  }
+
+  .who-title {
+    font-size: 24px;
+    font-weight: 500;
+    color: #fff;
+    letter-spacing: -0.02em;
+    margin-bottom: 18px;
+  }
+
+  .who-title i {
+    font-style: italic;
+    color: #5DCAA5;
+  }
+
+  .who-p {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.62);
+    line-height: 1.8;
+    margin-bottom: 14px;
+  }
+
+  .who-p b {
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 500;
+  }
+
+  .who-credentials {
+    margin-top: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .who-cred-item {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .who-icon-box {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .who-cred-content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .who-cred-title {
+    font-size: 13px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.88);
+    line-height: 1.2;
+  }
+
+  .who-cred-subtitle {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.38);
+  }
+
+  .who-photo-container {
+    background-color: rgba(255, 255, 255, 0.06);
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    aspect-ratio: 4/3;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  @media (min-width: 560px) {
+    .who-photo-container {
+      aspect-ratio: 3/4;
+    }
+  }
+
+  .who-photo-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 20px;
+  }
+
+  .who-photo-placeholder span {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.2);
+  }
+
+  .who-stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .who-stat-card {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 12px;
+    padding: 14px 10px;
+    text-align: center;
+  }
+
+  .who-stat-number {
+    font-size: 20px;
+    font-weight: 500;
+    color: #5DCAA5;
+  }
+
+  .who-stat-label {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.38);
+    line-height: 1.4;
+  }
+}
